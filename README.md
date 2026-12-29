@@ -14,7 +14,7 @@ I am a Computer Science and Engineering dual-degree (B.Tech + M.Tech) student in
 | [Structured JSON generation](https://github.com/Tej7351/Instruction-to-json-slm1) | QLoRA fine-tuning of Qwen2.5-0.5B; valid JSON rose from 6/10 to 10/10 on a small held-out prompt set. | Python, QLoRA, Transformers |
 | [DeepSeek research](https://github.com/Tej7351/deepseek-code) | RULER-style long-context evaluation (4K–128K tokens) and experiments with MoE routing and expert interpretability. | Python, LLM evaluation, MoE |
 | [Reinforcement learning](https://github.com/Tej7351/RLRewardOptimization) | Reward-design experiments in Frozen Lake and Taxi environments using Q-learning. | Python, Gymnasium, RL |
-| [SSLAM audio research](https://github.com/Tej7351/mySSLAM) | Academic reproduction and investigation of self-supervised audio mixtures, few-shot recognition and calibration. | Python, PyTorch, audio ML |
+| SSLAM audio research | Academic reproduction and investigation of self-supervised audio mixtures, few-shot recognition and calibration. | Python, PyTorch, audio ML |
 
 ## Engineering experience
 
